@@ -48,7 +48,7 @@ O Tributário-Societário Adv-OS transforma o Claude Code em um copiloto jurídi
 2. Vá em **Settings → Plugins → aba Pessoal → "+" → Uploads locais**
 3. Cole a URL deste repositório:
    ```
-   https://github.com/sbroggioadv/tributario-societario-adv-os-marketplace
+   https://github.com/Ia-Combativa-Market-Place/tributario-societario-adv-os-marketplace
    ```
 4. Sincronize e instale o plugin **tributario-societario-adv-os**
 5. Em qualquer sessão, rode `/start-tributario-societario` para configurar seu escritório
